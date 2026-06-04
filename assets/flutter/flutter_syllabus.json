@@ -1,488 +1,667 @@
 {
-  "flutter_syllabus": {
-    "module_1": {
+  "modules": [
+    {
+      "id": 1,
       "title": "Introduction to Flutter",
-      "topics": {
-        "what_is_flutter": [
-          "Introduction to Flutter",
-          "History of Flutter",
-          "Why Flutter",
-          "Features of Flutter",
-          "Advantages & Disadvantages",
-          "Flutter vs Native Development",
-          "Flutter vs React Native"
-        ],
-        "flutter_architecture": [
-          "Framework",
-          "Engine",
-          "Embedder",
-          "Dart Runtime",
-          "Widget Tree",
-          "Element Tree",
-          "Render Tree"
-        ],
-        "installation": [
-          "Flutter SDK Setup",
-          "Android Studio Setup",
-          "VS Code Setup",
-          "Emulator Setup",
-          "Flutter Doctor",
-          "Creating First Project"
-        ]
-      }
+      "sections": [
+        {
+          "title": "What is Flutter",
+          "topics": [
+            "Introduction to Flutter",
+            "History of Flutter",
+            "Why Flutter",
+            "Features of Flutter",
+            "Advantages & Disadvantages",
+            "Flutter vs Native Development",
+            "Flutter vs React Native"
+          ]
+        },
+        {
+          "title": "Flutter Architecture",
+          "topics": [
+            "Framework",
+            "Engine",
+            "Embedder",
+            "Dart Runtime",
+            "Widget Tree",
+            "Element Tree",
+            "Render Tree"
+          ]
+        },
+        {
+          "title": "Installation",
+          "topics": [
+            "Flutter SDK Setup",
+            "Android Studio Setup",
+            "VS Code Setup",
+            "Emulator Setup",
+            "Flutter Doctor",
+            "Creating First Project"
+          ]
+        }
+      ]
     },
-
-    "module_2": {
+    {
+      "id": 2,
       "title": "Dart Programming Language",
-      "topics": {
-        "basics": [
-          "Variables",
-          "Data Types",
-          "Operators",
-          "Input/Output",
-          "Type Inference (var, final, const)"
-        ],
-        "control_statements": [
-          "if-else",
-          "switch",
-          "for",
-          "while",
-          "do-while",
-          "break",
-          "continue"
-        ],
-        "functions": [
-          "Function Syntax",
-          "Arrow Functions",
-          "Optional Parameters",
-          "Named Parameters",
-          "Default Parameters"
-        ],
-        "oop_concepts": [
-          "Class & Object",
-          "Constructor",
-          "Named Constructor",
-          "Inheritance",
-          "Polymorphism",
-          "Abstraction",
-          "Encapsulation"
-        ],
-        "advanced_dart": [
-          "Mixins",
-          "Extensions",
-          "Generics",
-          "Abstract Classes",
-          "Interfaces",
-          "Factory Constructor",
-          "Callable Classes"
-        ],
-        "collections": [
-          "List",
-          "Set",
-          "Map"
-        ],
-        "null_safety": [
-          "Nullable Types",
-          "Null Assertion Operator (!)",
-          "Null-aware Operators"
-        ],
-        "async_programming": [
-          "Future",
-          "Async & Await",
-          "Stream",
-          "StreamController",
-          "Future vs Stream"
-        ]
-      }
+      "sections": [
+        {
+          "title": "Basics",
+          "topics": [
+            "Variables",
+            "Data Types",
+            "Operators",
+            "Input/Output",
+            "Type Inference (var, final, const)"
+          ]
+        },
+        {
+          "title": "Control Statements",
+          "topics": [
+            "if-else",
+            "switch",
+            "for",
+            "while",
+            "do-while",
+            "break",
+            "continue"
+          ]
+        },
+        {
+          "title": "Functions",
+          "topics": [
+            "Function Syntax",
+            "Arrow Functions",
+            "Optional Parameters",
+            "Named Parameters",
+            "Default Parameters"
+          ]
+        },
+        {
+          "title": "OOP Concepts",
+          "topics": [
+            "Class & Object",
+            "Constructor",
+            "Named Constructor",
+            "Inheritance",
+            "Polymorphism",
+            "Abstraction",
+            "Encapsulation"
+          ]
+        },
+        {
+          "title": "Advanced Dart",
+          "topics": [
+            "Mixins",
+            "Extensions",
+            "Generics",
+            "Abstract Classes",
+            "Interfaces",
+            "Factory Constructor",
+            "Callable Classes"
+          ]
+        },
+        {
+          "title": "Collections",
+          "topics": [
+            "List",
+            "Set",
+            "Map"
+          ]
+        },
+        {
+          "title": "Null Safety",
+          "topics": [
+            "Nullable Types",
+            "Null Assertion Operator (!)",
+            "Null-aware Operators"
+          ]
+        },
+        {
+          "title": "Asynchronous Programming",
+          "topics": [
+            "Future",
+            "Async & Await",
+            "Stream",
+            "StreamController",
+            "Future vs Stream"
+          ]
+        }
+      ]
     },
-
-    "module_3": {
+    {
+      "id": 3,
       "title": "Flutter Basics",
-      "topics": {
-        "project_structure": [
-          "main.dart",
-          "lib folder",
-          "pubspec.yaml"
-        ],
-        "app_lifecycle": [
-          "runApp()",
-          "MaterialApp",
-          "CupertinoApp",
-          "Scaffold"
-        ],
-        "widgets": [
-          "What is Widget",
-          "Widget Tree",
-          "Build Method"
-        ],
-        "stateless_widget": [
-          "Creation",
-          "Usage"
-        ],
-        "stateful_widget": [
-          "Creation",
-          "Usage",
-          "State Management Basics"
-        ]
-      }
+      "sections": [
+        {
+          "title": "Project Structure",
+          "topics": [
+            "main.dart",
+            "lib folder",
+            "pubspec.yaml"
+          ]
+        },
+        {
+          "title": "App Lifecycle",
+          "topics": [
+            "runApp()",
+            "MaterialApp",
+            "CupertinoApp",
+            "Scaffold"
+          ]
+        },
+        {
+          "title": "Widgets",
+          "topics": [
+            "What is Widget",
+            "Widget Tree",
+            "Build Method"
+          ]
+        },
+        {
+          "title": "Stateless Widget",
+          "topics": [
+            "Creation",
+            "Usage"
+          ]
+        },
+        {
+          "title": "Stateful Widget",
+          "topics": [
+            "Creation",
+            "Usage",
+            "State Management Basics"
+          ]
+        }
+      ]
     },
-
-    "module_4": {
+    {
+      "id": 4,
       "title": "Basic Widgets",
-      "topics": {
-        "layout_widgets": [
-          "Container",
-          "SizedBox",
-          "Padding",
-          "Center",
-          "Align",
-          "Expanded",
-          "Flexible",
-          "Spacer"
-        ],
-        "text_widgets": [
-          "Text",
-          "RichText",
-          "SelectableText"
-        ],
-        "image_widgets": [
-          "Image.asset",
-          "Image.network",
-          "Image.file"
-        ],
-        "button_widgets": [
-          "ElevatedButton",
-          "TextButton",
-          "OutlinedButton",
-          "IconButton",
-          "FloatingActionButton"
-        ],
-        "display_widgets": [
-          "Card",
-          "Chip",
-          "Divider",
-          "CircleAvatar",
-          "Badge"
-        ]
-      }
+      "sections": [
+        {
+          "title": "Layout Widgets",
+          "topics": [
+            "Container",
+            "SizedBox",
+            "Padding",
+            "Center",
+            "Align",
+            "Expanded",
+            "Flexible",
+            "Spacer"
+          ]
+        },
+        {
+          "title": "Text Widgets",
+          "topics": [
+            "Text",
+            "RichText",
+            "SelectableText"
+          ]
+        },
+        {
+          "title": "Image Widgets",
+          "topics": [
+            "Image.asset",
+            "Image.network",
+            "Image.file"
+          ]
+        },
+        {
+          "title": "Button Widgets",
+          "topics": [
+            "ElevatedButton",
+            "TextButton",
+            "OutlinedButton",
+            "IconButton",
+            "FloatingActionButton"
+          ]
+        },
+        {
+          "title": "Display Widgets",
+          "topics": [
+            "Card",
+            "Chip",
+            "Divider",
+            "CircleAvatar",
+            "Badge"
+          ]
+        }
+      ]
     },
-
-    "module_5": {
+    {
+      "id": 5,
       "title": "Layout & UI Design",
-      "topics": {
-        "row_column": [
-          "Row",
-          "Column",
-          "MainAxisAlignment",
-          "CrossAxisAlignment"
-        ],
-        "stack": [
-          "Stack",
-          "Positioned",
-          "Overlay UI"
-        ],
-        "wrap": [
-          "Wrap",
-          "Responsive Layouts"
-        ],
-        "grid": [
-          "GridView",
-          "GridView.builder"
-        ],
-        "list": [
-          "ListView",
-          "ListView.builder",
-          "ListTile"
-        ],
-        "scrollables": [
-          "SingleChildScrollView",
-          "CustomScrollView"
-        ],
-        "slivers": [
-          "SliverAppBar",
-          "SliverList",
-          "SliverGrid"
-        ]
-      }
+      "sections": [
+        {
+          "title": "Row & Column",
+          "topics": [
+            "Row",
+            "Column",
+            "MainAxisAlignment",
+            "CrossAxisAlignment"
+          ]
+        },
+        {
+          "title": "Stack",
+          "topics": [
+            "Stack",
+            "Positioned",
+            "Overlay UI"
+          ]
+        },
+        {
+          "title": "Wrap",
+          "topics": [
+            "Wrap",
+            "Responsive Layouts"
+          ]
+        },
+        {
+          "title": "Grid",
+          "topics": [
+            "GridView",
+            "GridView.builder"
+          ]
+        },
+        {
+          "title": "List",
+          "topics": [
+            "ListView",
+            "ListView.builder",
+            "ListTile"
+          ]
+        },
+        {
+          "title": "Scrollables",
+          "topics": [
+            "SingleChildScrollView",
+            "CustomScrollView"
+          ]
+        },
+        {
+          "title": "Slivers",
+          "topics": [
+            "SliverAppBar",
+            "SliverList",
+            "SliverGrid"
+          ]
+        }
+      ]
     },
-
-    "module_6": {
+    {
+      "id": 6,
       "title": "Navigation",
-      "topics": {
-        "navigator": [
-          "push()",
-          "pop()",
-          "pushReplacement()",
-          "pushAndRemoveUntil()"
-        ],
-        "routing": [
-          "Named Routes",
-          "Route Management",
-          "Passing Data Between Screens",
-          "Deep Linking",
-          "Router API"
-        ],
-        "navigation_widgets": [
-          "Bottom Navigation Bar",
-          "Drawer Navigation"
-        ]
-      }
+      "sections": [
+        {
+          "title": "Navigator",
+          "topics": [
+            "push()",
+            "pop()",
+            "pushReplacement()",
+            "pushAndRemoveUntil()"
+          ]
+        },
+        {
+          "title": "Routing",
+          "topics": [
+            "Named Routes",
+            "Route Management",
+            "Passing Data Between Screens",
+            "Deep Linking",
+            "Router API"
+          ]
+        },
+        {
+          "title": "Navigation Widgets",
+          "topics": [
+            "Bottom Navigation Bar",
+            "Drawer Navigation"
+          ]
+        }
+      ]
     },
-
-    "module_7": {
+    {
+      "id": 7,
       "title": "Forms & User Input",
-      "topics": {
-        "text_input": [
-          "TextField",
-          "TextFormField",
-          "TextEditingController"
-        ],
-        "validation": [
-          "Validator",
-          "Form Key"
-        ],
-        "input_widgets": [
-          "Checkbox",
-          "Radio",
-          "Switch",
-          "Slider",
-          "DropdownButton"
-        ]
-      }
+      "sections": [
+        {
+          "title": "Text Input",
+          "topics": [
+            "TextField",
+            "TextFormField",
+            "TextEditingController"
+          ]
+        },
+        {
+          "title": "Validation",
+          "topics": [
+            "Validator",
+            "Form Key"
+          ]
+        },
+        {
+          "title": "Input Widgets",
+          "topics": [
+            "Checkbox",
+            "Radio",
+            "Switch",
+            "Slider",
+            "DropdownButton"
+          ]
+        }
+      ]
     },
-
-    "module_8": {
+    {
+      "id": 8,
       "title": "State Management",
-      "topics": [
-        "setState",
-        "InheritedWidget",
-        "ChangeNotifier",
-        "ValueNotifier",
-        "Provider",
-        "Riverpod",
-        "Bloc",
-        "Cubit",
-        "GetX",
-        "MVVM Architecture"
+      "sections": [
+        {
+          "title": "Topics",
+          "topics": [
+            "setState",
+            "InheritedWidget",
+            "ChangeNotifier",
+            "ValueNotifier",
+            "Provider",
+            "Riverpod",
+            "Bloc",
+            "Cubit",
+            "GetX",
+            "MVVM Architecture"
+          ]
+        }
       ]
     },
-
-    "module_9": {
+    {
+      "id": 9,
       "title": "Flutter Lifecycle",
-      "topics": {
-        "stateful_widget_lifecycle": [
-          "createState",
-          "initState",
-          "didChangeDependencies",
-          "build",
-          "didUpdateWidget",
-          "deactivate",
-          "dispose"
-        ],
-        "app_lifecycle": [
-          "resumed",
-          "inactive",
-          "paused",
-          "detached"
-        ]
-      }
+      "sections": [
+        {
+          "title": "StatefulWidget Lifecycle",
+          "topics": [
+            "createState",
+            "initState",
+            "didChangeDependencies",
+            "build",
+            "didUpdateWidget",
+            "deactivate",
+            "dispose"
+          ]
+        },
+        {
+          "title": "App Lifecycle",
+          "topics": [
+            "resumed",
+            "inactive",
+            "paused",
+            "detached"
+          ]
+        }
+      ]
     },
-
-    "module_10": {
+    {
+      "id": 10,
       "title": "Flutter Rendering System",
-      "topics": [
-        "Widget Tree",
-        "Element Tree",
-        "Render Tree",
-        "Rendering Pipeline",
-        "Build Phase",
-        "Layout Phase",
-        "Paint Phase",
-        "RepaintBoundary",
-        "Render Objects"
+      "sections": [
+        {
+          "title": "Topics",
+          "topics": [
+            "Widget Tree",
+            "Element Tree",
+            "Render Tree",
+            "Rendering Pipeline",
+            "Build Phase",
+            "Layout Phase",
+            "Paint Phase",
+            "RepaintBoundary",
+            "Render Objects"
+          ]
+        }
       ]
     },
-
-    "module_11": {
+    {
+      "id": 11,
       "title": "Networking",
-      "topics": [
-        "HTTP Package",
-        "GET Request",
-        "POST Request",
-        "PUT Request",
-        "DELETE Request",
-        "REST API Integration",
-        "JSON Parsing",
-        "Serialization",
-        "Error Handling",
-        "Dio Package"
+      "sections": [
+        {
+          "title": "Topics",
+          "topics": [
+            "HTTP Package",
+            "GET Request",
+            "POST Request",
+            "PUT Request",
+            "DELETE Request",
+            "REST API Integration",
+            "JSON Parsing",
+            "Serialization",
+            "Error Handling",
+            "Dio Package"
+          ]
+        }
       ]
     },
-
-    "module_12": {
+    {
+      "id": 12,
       "title": "Local Storage",
-      "topics": [
-        "SharedPreferences",
-        "Hive",
-        "SQLite",
-        "ObjectBox",
-        "Secure Storage"
+      "sections": [
+        {
+          "title": "Topics",
+          "topics": [
+            "SharedPreferences",
+            "Hive",
+            "SQLite",
+            "ObjectBox",
+            "Secure Storage"
+          ]
+        }
       ]
     },
-
-    "module_13": {
+    {
+      "id": 13,
       "title": "Firebase",
-      "topics": [
-        "Firebase Setup",
-        "Firebase Core",
-        "Email Login",
-        "Google Sign-In",
-        "Phone Authentication",
-        "Cloud Firestore",
-        "Realtime Database",
-        "Firebase Storage",
-        "Firebase Messaging (FCM)",
-        "Crashlytics",
-        "Analytics"
+      "sections": [
+        {
+          "title": "Topics",
+          "topics": [
+            "Firebase Setup",
+            "Firebase Core",
+            "Email Login",
+            "Google Sign-In",
+            "Phone Authentication",
+            "Cloud Firestore",
+            "Realtime Database",
+            "Firebase Storage",
+            "Firebase Messaging (FCM)",
+            "Crashlytics",
+            "Analytics"
+          ]
+        }
       ]
     },
-
-    "module_14": {
+    {
+      "id": 14,
       "title": "Animations",
-      "topics": [
-        "AnimatedContainer",
-        "AnimatedOpacity",
-        "AnimationController",
-        "Tween",
-        "Hero Animation",
-        "Custom Animations",
-        "Lottie Animations"
+      "sections": [
+        {
+          "title": "Topics",
+          "topics": [
+            "AnimatedContainer",
+            "AnimatedOpacity",
+            "AnimationController",
+            "Tween",
+            "Hero Animation",
+            "Custom Animations",
+            "Lottie Animations"
+          ]
+        }
       ]
     },
-
-    "module_15": {
+    {
+      "id": 15,
       "title": "Architecture",
-      "topics": [
-        "MVC",
-        "MVP",
-        "MVVM",
-        "Clean Architecture",
-        "Repository Pattern",
-        "Dependency Injection",
-        "SOLID Principles"
+      "sections": [
+        {
+          "title": "Topics",
+          "topics": [
+            "MVC",
+            "MVP",
+            "MVVM",
+            "Clean Architecture",
+            "Repository Pattern",
+            "Dependency Injection",
+            "SOLID Principles"
+          ]
+        }
       ]
     },
-
-    "module_16": {
+    {
+      "id": 16,
       "title": "Design Patterns",
-      "topics": [
-        "Singleton",
-        "Factory",
-        "Observer",
-        "Repository",
-        "Dependency Injection",
-        "Service Locator"
+      "sections": [
+        {
+          "title": "Topics",
+          "topics": [
+            "Singleton",
+            "Factory",
+            "Observer",
+            "Repository",
+            "Dependency Injection",
+            "Service Locator"
+          ]
+        }
       ]
     },
-
-    "module_17": {
+    {
+      "id": 17,
       "title": "Platform Integration",
-      "topics": [
-        "Platform Channels",
-        "Native Android Integration",
-        "Native iOS Integration",
-        "MethodChannel",
-        "EventChannel",
-        "FFI"
+      "sections": [
+        {
+          "title": "Topics",
+          "topics": [
+            "Platform Channels",
+            "Native Android Integration",
+            "Native iOS Integration",
+            "MethodChannel",
+            "EventChannel",
+            "FFI"
+          ]
+        }
       ]
     },
-
-    "module_18": {
+    {
+      "id": 18,
       "title": "Performance Optimization",
-      "topics": [
-        "const Widgets",
-        "Lazy Loading",
-        "ListView.builder",
-        "Rebuild Optimization",
-        "Keys",
-        "Memory Management",
-        "Isolates",
-        "Flutter DevTools"
+      "sections": [
+        {
+          "title": "Topics",
+          "topics": [
+            "const Widgets",
+            "Lazy Loading",
+            "ListView.builder",
+            "Rebuild Optimization",
+            "Keys",
+            "Memory Management",
+            "Isolates",
+            "Flutter DevTools"
+          ]
+        }
       ]
     },
-
-    "module_19": {
+    {
+      "id": 19,
       "title": "Testing",
-      "topics": [
-        "Unit Testing",
-        "Widget Testing",
-        "Integration Testing",
-        "Mocking",
-        "Test Coverage"
+      "sections": [
+        {
+          "title": "Topics",
+          "topics": [
+            "Unit Testing",
+            "Widget Testing",
+            "Integration Testing",
+            "Mocking",
+            "Test Coverage"
+          ]
+        }
       ]
     },
-
-    "module_20": {
+    {
+      "id": 20,
       "title": "Deployment",
-      "topics": [
-        "APK Generation",
-        "AAB Generation",
-        "Play Store Release",
-        "App Store Release",
-        "Build Flavors",
-        "CI/CD"
+      "sections": [
+        {
+          "title": "Topics",
+          "topics": [
+            "APK Generation",
+            "AAB Generation",
+            "Play Store Release",
+            "App Store Release",
+            "Build Flavors",
+            "CI/CD"
+          ]
+        }
       ]
     },
-
-    "module_21": {
+    {
+      "id": 21,
       "title": "Advanced Flutter",
-      "topics": [
-        "Custom Widgets",
-        "Custom Painter",
-        "Custom Clipper",
-        "Render Objects",
-        "Responsive UI",
-        "Adaptive UI",
-        "Flutter Web",
-        "Flutter Desktop",
-        "Micro Animations",
-        "Internationalization (i18n)",
-        "Localization (l10n)",
-        "Accessibility"
+      "sections": [
+        {
+          "title": "Topics",
+          "topics": [
+            "Custom Widgets",
+            "Custom Painter",
+            "Custom Clipper",
+            "Render Objects",
+            "Responsive UI",
+            "Adaptive UI",
+            "Flutter Web",
+            "Flutter Desktop",
+            "Micro Animations",
+            "Internationalization (i18n)",
+            "Localization (l10n)",
+            "Accessibility"
+          ]
+        }
       ]
     },
-
-    "module_22": {
+    {
+      "id": 22,
       "title": "Interview Focused Topics",
-      "topics": [
-        "Flutter Architecture",
-        "Widget Lifecycle",
-        "Stateful vs Stateless Widget",
-        "Widget Tree",
-        "Element Tree",
-        "Render Tree",
-        "BuildContext",
-        "Keys",
-        "Future vs Stream",
-        "Async/Await",
-        "Navigation",
-        "State Management",
-        "Provider",
-        "Riverpod",
-        "Bloc",
-        "MVVM",
-        "Clean Architecture",
-        "Dependency Injection",
-        "Firebase",
-        "API Integration",
-        "Performance Optimization",
-        "Local Storage",
-        "Lifecycle Methods",
-        "Flutter Rendering",
-        "Mounted Check",
-        "RepaintBoundary",
-        "Platform Channels"
+      "sections": [
+        {
+          "title": "Topics",
+          "topics": [
+            "Flutter Architecture",
+            "Widget Lifecycle",
+            "Stateful vs Stateless Widget",
+            "Widget Tree",
+            "Element Tree",
+            "Render Tree",
+            "BuildContext",
+            "Keys",
+            "Future vs Stream",
+            "Async/Await",
+            "Navigation",
+            "State Management",
+            "Provider",
+            "Riverpod",
+            "Bloc",
+            "MVVM",
+            "Clean Architecture",
+            "Dependency Injection",
+            "Firebase",
+            "API Integration",
+            "Performance Optimization",
+            "Local Storage",
+            "Lifecycle Methods",
+            "Flutter Rendering",
+            "Mounted Check",
+            "RepaintBoundary",
+            "Platform Channels"
+          ]
+        }
       ]
     }
-  }
+  ]
 }
